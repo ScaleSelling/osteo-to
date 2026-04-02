@@ -1,0 +1,21 @@
+{
+  "name": "Toronto Osteopathy & Wellness",
+  "short_name": "Toronto Osteopathy",
+  "description": "Expert osteopathic manual therapy and registered massage therapy in North York, Toronto.",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#2A4849",
+  "background_color": "#f5f3ee",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
